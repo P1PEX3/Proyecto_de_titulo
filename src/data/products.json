@@ -1,0 +1,600 @@
+[
+  {
+    "id": 41,
+    "name": "Polera Básica Algodón",
+    "category": "poleras",
+    "gender": "hombre",
+    "brand": "H&M",
+    "color": "negro",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "price": 9990,
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=60",
+    "store": "H&M",
+    "addedAt": "2025-10-01"
+  },
+  {
+    "id": 1,
+    "name": "Nike air force 1' 0,7  lv8",
+    "brand": "Nike",
+    "price": 99000,
+    "gender": "hombre",
+    "category": "zapatillas",
+    "color": "",
+    "image": "https://nikeclprod.vtexassets.com/arquivos/ids/1314478-1200-1200?v=638809439496230000&width=1200&height=1200&aspect=true"
+  },
+  {
+    "id": 2,
+    "name": "Nike air force 1' 0,7  lv8",
+    "brand": "Nike",
+    "price": 109990,
+    "gender": "hombre",
+    "category": "zapatillas",
+    "color": "",
+    "image": "https://nikeclprod.vtexassets.com/arquivos/ids/1314493-1200-1200?v=638809439664430000&width=1200&height=1200&aspect=true"
+  },
+  {
+    "id": 3,
+    "name": "Nike Air Force 1 '07 Mid",
+    "brand": "Nike",
+    "price": 84990,
+    "gender": "mujer",
+    "category": "zapatillas",
+    "color": "Blanco",
+    "image": "https://nikeclprod.vtexassets.com/arquivos/ids/685506-1200-1200?v=638162152771970000&width=1200&height=1200&aspect=true"
+  },
+  {
+    "id": 4,
+    "name": "Nike Club Fleece",
+    "brand": "Nike",
+    "price": 49990,
+    "gender": "hombre",
+    "category": "ropa",
+    "color": "Gris",
+    "image": "https://nikeclprod.vtexassets.com/arquivos/ids/1488601-1200-1200?v=638974351457630000&width=1200&height=1200&aspect=true"
+  },
+  {
+    "id": 5,
+    "name": "Nike Tech",
+    "brand": "Nike",
+    "price": 86990,
+    "gender": "hombre",
+    "category": "ropa",
+    "color": "Negro",
+    "image": "https://nikeclprod.vtexassets.com/arquivos/ids/1468867-1200-1200?v=638968277116630000&width=1200&height=1200&aspect=true"
+  },
+  {
+    "id": 6,
+    "name": "Jordan Brooklyn",
+    "brand": "Nike",
+    "price": 74990,
+    "gender": "mujer",
+    "category": "ropa",
+    "color": "",
+    "image": "https://nikeclprod.vtexassets.com/arquivos/ids/1501916-1200-1200?v=638980588897400000&width=1200&height=1200&aspect=true"
+  },
+  {
+    "id": 7,
+    "name": "Nike Sportswear Club Fleece",
+    "brand": "Nike",
+    "price": 59990,
+    "gender": "mujer",
+    "category": "ropa",
+    "color": "",
+    "image": "https://nikeclprod.vtexassets.com/arquivos/ids/1502228-1200-1200?v=638980589987700000&width=1200&height=1200&aspect=true"
+  },
+  {
+    "id": 8,
+    "name": "Nike Heritage",
+    "brand": "Nike",
+    "price": 15990,
+    "gender": "unisex",
+    "category": "accesorios",
+    "color": "rojo",
+    "image": "https://nikeclprod.vtexassets.com/arquivos/ids/1184700-1200-1200?v=638705719571130000&width=1200&height=1200&aspect=true"
+  },
+  {
+    "id": 9,
+    "name": "Nike Dri-FIT Club",
+    "brand": "Nike",
+    "price": 27990,
+    "gender": "unisex",
+    "category": "accesorios",
+    "color": "",
+    "image": "https://nikeclprod.vtexassets.com/arquivos/ids/1487992-1200-1200?v=638974349297600000&width=1200&height=1200&aspect=true"
+  },
+  {
+    "id": 10,
+    "name": "Nike Dri-FIT Club",
+    "brand": "Nike",
+    "price": 24990,
+    "gender": "unisex",
+    "category": "accesorios",
+    "color": "negro",
+    "image": "https://nikeclprod.vtexassets.com/arquivos/ids/1119404-1200-1200?v=638641802932830000&width=1200&height=1200&aspect=true"
+  },
+  {
+    "id": 11,
+    "name": "VESTIDO CORTO TERCIOPELO - THE ITEM ZARA WOMAN",
+    "brand": "Zara",
+    "price": 109990,
+    "gender": "mujer",
+    "category": "ropa",
+    "color": "negro",
+    "image": "https://static.zara.net/assets/public/2180/9981/03a448319388/6809ded151ba/09059128800-p/09059128800-p.jpg?ts=1763460483754&w=563"
+  },
+  {
+    "id": 12,
+    "name": "VESTIDO MIDI POPELÍN ESTAMPADO FLORES",
+    "brand": "Zara",
+    "price": 50990,
+    "gender": "mujer",
+    "category": "ropa",
+    "color": "Crudo/Amarillo",
+    "image": "https://static.zara.net/assets/public/2bfb/35de/8368475c896f/08db0cc2862f/08155408100-p/08155408100-p.jpg?ts=1752830802042&w=563"
+  },
+  {
+    "id": 13,
+    "name": "VESTIDO CORTO HALTER GODETS",
+    "brand": "Zara",
+    "price": 37990,
+    "gender": "mujer",
+    "category": "ropa",
+    "color": "Blanco",
+    "image": "https://static.zara.net/assets/public/4c23/62ad/594747dfb506/bf5342091d1e/03067350250-p/03067350250-p.jpg?ts=1747823729629&w=563"
+  },
+  {
+    "id": 14,
+    "name": "VESTIDO CORTO POPELÍN ZW COLLECTION",
+    "brand": "Zara",
+    "price": 37990,
+    "gender": "mujer",
+    "category": "ropa",
+    "color": "negro",
+    "image": "https://static.zara.net/assets/public/3e60/fc45/784d4be3ab3a/b1a17280fbde/02731085800-p/02731085800-p.jpg?ts=1743765085575&w=563"
+  },
+  {
+    "id": 15,
+    "name": "VESTIDO LARGO ENCAJE",
+    "brand": "Zara",
+    "price": 37990,
+    "gender": "mujer",
+    "category": "ropa",
+    "color": "Cuerda oscuro",
+    "image": "https://static.zara.net/assets/public/6d3c/4c80/cc1b448286b7/7e40da5313d4/01058160748-p/01058160748-p.jpg?ts=1744187314754&w=563"
+  },
+  {
+    "id": 16,
+    "name": "JEANS BALLOON FIT",
+    "brand": "Zara",
+    "price": 50990,
+    "gender": "hombre",
+    "category": "ropa",
+    "color": "Azul medio",
+    "image": "https://static.zara.net/assets/public/45a1/255d/44604dec948b/d4cee61713dd/06045410427-000-p/06045410427-000-p.jpg?ts=1761741676536&w=563"
+  },
+  {
+    "id": 17,
+    "name": "SUDADERA CREWNECK NFL MIAMI DOLPHINS",
+    "brand": "Zara",
+    "price": 50990,
+    "gender": "hombre",
+    "category": "ropa",
+    "color": "Verde claro",
+    "image": "https://static.zara.net/assets/public/1274/a949/e43f49268707/c955fde16fdd/00962506526-p/00962506526-p.jpg?ts=1762245150344&w=563"
+  },
+  {
+    "id": 18,
+    "name": "CAMISETA LAVADA NFL GREEN BAY PACKERS",
+    "brand": "Zara",
+    "price": 45990,
+    "gender": "hombre",
+    "category": "ropa",
+    "color": "Verde",
+    "image": "https://static.zara.net/assets/public/23a4/b63a/a8d64c0cb204/b7b9d075c484/00962522500-p/00962522500-p.jpg?ts=1762257064274&w=563"
+  },
+  {
+    "id": 19,
+    "name": "CAMISETA RELAXED FIT ESTRUCTURA",
+    "brand": "Zara",
+    "price": 25990,
+    "gender": "hombre",
+    "category": "ropa",
+    "color": "Negro",
+    "image": "https://static.zara.net/assets/public/d471/00dd/0cf84ea89770/3221b103d111/00526342800-p/00526342800-p.jpg?ts=1763727377264&w=563"
+  },
+  {
+    "id": 20,
+    "name": "CAMISETA LAVADA NFL NEW YORK GIANTS",
+    "brand": "Zara",
+    "price": 37990,
+    "gender": "hombre",
+    "category": "ropa",
+    "color": "Gris vigoré",
+    "image": "https://static.zara.net/assets/public/64c4/56c7/e4594b578117/507e8b500231/00962521803-p/00962521803-p.jpg?ts=1762245154130&w=563"
+  },
+  {
+    "id": 21,
+    "name": "Camisa M/L Kenny South Park Overalls Negro Zoo York",
+    "brand": "Zoo York",
+    "price": 17990,
+    "gender": "hombre",
+    "category": "ropa",
+    "color": "Negro",
+    "image": "https://www.zooyork.cl/media/catalog/product/1/0/10029464ne_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1355&width=920&canvas=920:1355"
+  },
+  {
+    "id": 22,
+    "name": "Polera Manga Corta Zy Wash Rosado Zoo York",
+    "brand": "Zoo York",
+    "price": 0,
+    "gender": "hombre",
+    "category": "ropa",
+    "color": "Rosado",
+    "image": "https://www.zooyork.cl/media/catalog/product/1/0/10029921dp_1-1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1355&width=920&canvas=920:1355"
+  },
+  {
+    "id": 23,
+    "name": "Polera Manga Corta Box Negro ERRANTE",
+    "brand": "Zoo York",
+    "price": 8990,
+    "gender": "hombre",
+    "category": "ropa",
+    "color": "Negro",
+    "image": "https://www.zooyork.cl/media/catalog/product/1/0/10029940ne_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1355&width=920&canvas=920:1355"
+  },
+  {
+    "id": 24,
+    "name": "Poleron Hood Selection Rojo Zoo York",
+    "brand": "Zoo York",
+    "price": 11990,
+    "gender": "hombre",
+    "category": "ropa",
+    "color": "rojo",
+    "image": "https://www.zooyork.cl/media/catalog/product/1/0/10029913rj_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1355&width=920&canvas=920:1355"
+  },
+  {
+    "id": 25,
+    "name": "Polera Manga Corta Garfield Idle Beige ERRANTE",
+    "brand": "Zoo York",
+    "price": 8990,
+    "gender": "hombre",
+    "category": "ropa",
+    "color": "",
+    "image": "https://www.zooyork.cl/media/catalog/product/1/0/10030027iv_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1355&width=920&canvas=920:1355"
+  },
+  {
+    "id": 26,
+    "name": "Polera Manga Corta Garfield Doodles Tower Morado ERRANTE",
+    "brand": "Zoo York",
+    "price": 8990,
+    "gender": "hombre",
+    "category": "ropa",
+    "color": "morado",
+    "image": "https://www.zooyork.cl/media/catalog/product/1/0/10030024mo_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1355&width=920&canvas=920:1355"
+  },
+  {
+    "id": 27,
+    "name": "Polera Manga Corta Zoobway Blanco Zoo York",
+    "brand": "Zoo York",
+    "price": 5990,
+    "gender": "hombre",
+    "category": "ropa",
+    "color": "blanco",
+    "image": "https://www.zooyork.cl/media/catalog/product/1/0/10030560bl_web.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1355&width=920&canvas=920:1355"
+  },
+  {
+    "id": 28,
+    "name": "Poleron Zip Original Frank Verde Zoo York",
+    "brand": "Zoo York",
+    "price": 16990,
+    "gender": "hombre",
+    "category": "ropa",
+    "color": "verde",
+    "image": "https://www.zooyork.cl/media/catalog/product/1/0/10029900ol_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1355&width=920&canvas=920:1355"
+  },
+  {
+    "id": 29,
+    "name": "Jockey Original Negro Zoo York",
+    "brand": "Zoo York",
+    "price": 15990,
+    "gender": "hombre",
+    "category": "accesorios",
+    "color": "negro",
+    "image": "https://www.zooyork.cl/media/catalog/product/1/0/10029870ne_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1355&width=920&canvas=920:1355"
+  },
+  {
+    "id": 30,
+    "name": "Jogger Original Mellow Negro Zoo York",
+    "brand": "Zoo York",
+    "price": 17990,
+    "gender": "hombre",
+    "category": "ropa",
+    "color": "negro",
+    "image": "https://www.zooyork.cl/media/catalog/product/1/0/10030513ne_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1355&width=920&canvas=920:1355"
+  },
+  {
+    "id": 42,
+    "name": "Pantalón Cargo",
+    "category": "pantalones",
+    "gender": "unisex",
+    "brand": "Zara",
+    "color": "verde",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "price": 29990,
+    "image": "https://images.unsplash.com/photo-1548883354-3c3b2c9e3f7b?auto=format&fit=crop&w=800&q=60",
+    "store": "Zara",
+    "addedAt": "2025-09-25"
+  },
+  {
+    "id": 43,
+    "name": "Zapatillas Urbanas",
+    "category": "zapatillas",
+    "gender": "mujer",
+    "brand": "Nike",
+    "color": "blanco",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39"
+    ],
+    "price": 69990,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=70",
+    "store": "Nike Store",
+    "addedAt": "2025-10-10"
+    
+  },
+  {
+    "id": 101,
+    "name": "Polera oversize negra",
+    "brand": "H&M",
+    "price": 12990,
+    "gender": "hombre",
+    "category": "poleras",
+    "color": "negro",
+    "image": ""
+  },
+  {
+    "id": 102,
+    "name": "Polera básica blanca",
+    "brand": "Zara",
+    "price": 9990,
+    "gender": "mujer",
+    "category": "poleras",
+    "color": "blanco",
+    "image": ""
+  },
+  {
+    "id": 103,
+    "name": "Polera gráfica Stranger Things",
+    "brand": "Pull&Bear",
+    "price": 15990,
+    "gender": "unisex",
+    "category": "poleras",
+    "color": "negro",
+    "image": ""
+  },
+  {
+    "id": 104,
+    "name": "Polera deportiva Dri-FIT",
+    "brand": "Nike",
+    "price": 19990,
+    "gender": "hombre",
+    "category": "poleras",
+    "color": "azul",
+    "image": ""
+  },
+  {
+    "id": 105,
+    "name": "Polera crop top beige",
+    "brand": "Bershka",
+    "price": 12990,
+    "gender": "mujer",
+    "category": "poleras",
+    "color": "beige",
+    "image": ""
+  },
+  {
+    "id": 106,
+    "name": "Polera de algodón cuello redondo",
+    "brand": "Uniqlo",
+    "price": 11990,
+    "gender": "unisex",
+    "category": "poleras",
+    "color": "gris",
+    "image": ""
+  },
+
+  {
+    "id": 107,
+    "name": "Jeans skinny azul",
+    "brand": "Levi's",
+    "price": 34990,
+    "gender": "mujer",
+    "category": "pantalones",
+    "color": "azul",
+    "image": ""
+  },
+  {
+    "id": 108,
+    "name": "Jeans recto tiro medio",
+    "brand": "Zara",
+    "price": 29990,
+    "gender": "hombre",
+    "category": "pantalones",
+    "color": "azul claro",
+    "image": ""
+  },
+  {
+    "id": 109,
+    "name": "Jogger deportivo gris",
+    "brand": "Adidas",
+    "price": 27990,
+    "gender": "unisex",
+    "category": "pantalones",
+    "color": "gris",
+    "image": ""
+  },
+  {
+    "id": 110,
+    "name": "Pantalón sastre negro",
+    "brand": "Mango",
+    "price": 32990,
+    "gender": "mujer",
+    "category": "pantalones",
+    "color": "negro",
+    "image": ""
+  },
+  {
+    "id": 111,
+    "name": "Pantalón cargo verde oliva",
+    "brand": "H&M",
+    "price": 25990,
+    "gender": "hombre",
+    "category": "pantalones",
+    "color": "verde oliva",
+    "image": ""
+  },
+  {
+    "id": 112,
+    "name": "Leggings deportivos compresión",
+    "brand": "Under Armour",
+    "price": 24990,
+    "gender": "mujer",
+    "category": "pantalones",
+    "color": "negro",
+    "image": ""
+  },
+
+  {
+    "id": 113,
+    "name": "Zapatillas Air Max 270",
+    "brand": "Nike",
+    "price": 99990,
+    "gender": "unisex",
+    "category": "zapatillas",
+    "color": "blanco",
+    "image": ""
+  },
+  {
+    "id": 114,
+    "name": "Zapatillas Superstar",
+    "brand": "Adidas",
+    "price": 89990,
+    "gender": "unisex",
+    "category": "zapatillas",
+    "color": "blanco",
+    "image": ""
+  },
+  {
+    "id": 115,
+    "name": "Zapatillas clásicas Chuck Taylor",
+    "brand": "Converse",
+    "price": 59990,
+    "gender": "unisex",
+    "category": "zapatillas",
+    "color": "negro",
+    "image": ""
+  },
+  {
+    "id": 116,
+    "name": "Zapatillas de running Ultraboost",
+    "brand": "Adidas",
+    "price": 129990,
+    "gender": "unisex",
+    "category": "zapatillas",
+    "color": "negro",
+    "image": ""
+  },
+  {
+    "id": 117,
+    "name": "Botines de cuero café",
+    "brand": "Cat",
+    "price": 79990,
+    "gender": "hombre",
+    "category": "zapatillas",
+    "color": "café",
+    "image": ""
+  },
+  {
+    "id": 118,
+    "name": "Zapatillas plataforma blancas",
+    "brand": "Bershka",
+    "price": 45990,
+    "gender": "mujer",
+    "category": "zapatillas",
+    "color": "blanco",
+    "image": ""
+  },
+
+  {
+    "id": 119,
+    "name": "Chaqueta de mezclilla azul",
+    "brand": "Levi's",
+    "price": 69990,
+    "gender": "unisex",
+    "category": "chaquetas",
+    "color": "azul",
+    "image": ""
+  },
+  {
+    "id": 120,
+    "name": "Parka acolchada larga",
+    "brand": "The North Face",
+    "price": 159990,
+    "gender": "mujer",
+    "category": "chaquetas",
+    "color": "negro",
+    "image": ""
+  },
+  {
+    "id": 121,
+    "name": "Cazadora biker de ecocuero",
+    "brand": "Zara",
+    "price": 59990,
+    "gender": "mujer",
+    "category": "chaquetas",
+    "color": "negro",
+    "image": ""
+  },
+  {
+    "id": 122,
+    "name": "Cortaviento deportivo",
+    "brand": "Nike",
+    "price": 64990,
+    "gender": "hombre",
+    "category": "chaquetas",
+    "color": "rojo",
+    "image": ""
+  },
+  {
+    "id": 123,
+    "name": "Abrigo de lana camel",
+    "brand": "Mango",
+    "price": 119990,
+    "gender": "mujer",
+    "category": "chaquetas",
+    "color": "camel",
+    "image": ""
+  },
+  {
+    "id": 124,
+    "name": "Chaqueta puffer corta",
+    "brand": "H&M",
+    "price": 54990,
+    "gender": "unisex",
+    "category": "chaquetas",
+    "color": "verde",
+    "image": ""
+  }
+]
+

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "hm",
+    "name": "H&M",
+    "rating": 4.2,
+    "reviews": 183,
+    "trustLevel": "Alto"
+  },
+  {
+    "id": "zara",
+    "name": "Zara",
+    "rating": 4.0,
+    "reviews": 241,
+    "trustLevel": "Alto"
+  },
+  {
+    "id": "nike",
+    "name": "Nike Store",
+    "rating": 4.5,
+    "reviews": 520,
+    "trustLevel": "Muy alto"
+  },
+  {
+    "id": "puma",
+    "name": "Puma",
+    "rating": 4.1,
+    "reviews": 97,
+    "trustLevel": "Alto"
+  },
+  {
+    "id": "levis",
+    "name": "Levi's",
+    "rating": 4.3,
+    "reviews": 155,
+    "trustLevel": "Alto"
+  }
+]
